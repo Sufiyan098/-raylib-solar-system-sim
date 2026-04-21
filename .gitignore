@@ -1,0 +1,5 @@
+*.exe
+*.dll
+*.a
+*.zip
+raylib-5.0_win64_mingw-w64/
